@@ -5,13 +5,14 @@ import MobileStickyBar from "@/components/layout/MobileStickyBar";
 import HeroSection from "@/components/sections/HeroSection";
 import SymptomsSection from "@/components/sections/SymptomsSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
-import DoctorSection from "@/components/sections/DoctorSection";
 import TreatmentSection from "@/components/sections/TreatmentSection";
 import WhyChooseSection from "@/components/sections/WhyChooseSection";
 import CtaSection from "@/components/sections/CtaSection";
 import Footer from "@/components/layout/Footer";
 import BookingModal from "@/components/ui/BookingModal";
 import FaqSection from "@/components/sections/FaqSection";
+import GallerySection from "@/components/sections/GallerySection";
+import DoctorSection from "@/components/sections/DoctorSection";
 
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -33,6 +34,7 @@ export default function Home() {
         <DoctorSection />
         <TreatmentSection onOpenModal={openModal} />
         <WhyChooseSection onOpenModal={openModal} />
+        <GallerySection />
         <FaqSection onOpenModal={openModal} />
         <CtaSection />
         <Footer />

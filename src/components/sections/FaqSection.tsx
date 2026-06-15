@@ -65,7 +65,7 @@ export default function FaqSection({ onOpenModal }: FaqSectionProps) {
             Ready for Clear Vision? Book Your Evaluation <ArrowRight size={20} />
           </button>
           <p className="mt-6 text-gray-500 font-bold italic text-sm">
-            Still have a question? Ask us directly on WhatsApp or during your free evaluation.
+            Still have a question? Ask us directly on WhatsApp or during your evaluation.
           </p>
         </div>
       </div>
