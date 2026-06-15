@@ -17,12 +17,16 @@
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 body {
   font-family: 'Nunito', sans-serif;
   background-color: #fcfbf9;
   color: #000;
+  width: 100%;
+  overflow-x: hidden;
 }
 
 ::selection {

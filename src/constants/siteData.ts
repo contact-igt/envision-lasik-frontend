@@ -228,7 +228,7 @@ export const whyEnvisionData = {
     },
     {
       num: "03",
-      title: "London-Trained Surgeon",
+      title: "Internationally Trained Surgeon",
       desc: "Dr. Vaishalli Sathe brings global exposure and years of surgical experience to personalised eye care in Aundh.",
     },
     {
@@ -253,18 +253,32 @@ export const whyEnvisionData = {
 export const doctorData = {
   title: "In Safe Hands — Meet Dr. Vaishalli Sathe",
   description:
-    "Every eye is different. Every patient’s lifestyle is different. That’s why Dr. Vaishalli Sathe does not treat LASIK like a one-size-fits-all procedure. She first studies your eye power, corneal thickness, eye surface health, lifestyle needs, and long-term safety before recommending LASIK, SMILE, PRK, ICL, or advising against surgery if needed. Trained at renowned institutes in India and Moorfields Eye Hospital, London, Dr. Vaishalli brings advanced clinical expertise with warm, personalised care right here in Aundh, Pune.",
+    "Every eye is different. Every life is different. That's why Dr. Vaishalli doesn't just perform cataract surgery — she listens first, plans carefully, and chooses the lens that fits how you actually live. Trained at renowned institutes in India, she got exposed to Global best practices in Eye Surgery at Moorfields Eye Hospital, London, she brings world-class expertise to warm, personalised care right here in Aundh.",
+  highlights: [
+    "Trained under SMILE Pioneers in India",
+    "Advanced LASIK & Vision Correction Expert",
+  ],
   credentials: [
     "MBBS + DNB Ophthalmology",
     "Consultant Surgeon & Medical Director",
-    "Trained at renowned institutes in India and Moorfields Eye Hospital, London",
+    "Dr Vaishalli Sathe got trained in LASIK/SMILE Surgery under a renowned LASIK Surgeon who is a pioneer of SMILE SURGERY in India",
     "Pediatric Ophthalmologist & Squint Surgeon",
     "Experienced in LASIK, cataract surgery, squint care, and personalised eye care",
   ],
   stats: [
     { value: "5,000+", label: "Surgeries Performed" },
     { value: "18+", label: "Years of Experience" },
-    { value: "London-Trained", label: "Moorfields Eye Hospital Exposure" },
+    { value: "Trained at Renowned", label: "Institutes in India and London" },
+  ],
+    credentialsBadges: [
+    "Trained at renowned Institutes",
+    "India",
+    "London",
+  ],
+  specializationBadges: [
+    { icon: "Eye", label: "Advanced LASIK" },
+    { icon: "Eye", label: "Vision Correction" },
+    { icon: "Heart", label: "Personalised Eye Care" },
   ],
 };
 
@@ -332,16 +346,34 @@ export const testimonialsData = {
         "I was initially nervous and sceptical about SMILE LASIK eye surgery before consulting Dr Vaishali. She guided me accurately throughout the entire journey, from initial consultation to surgery to post op recovery as well. Just within a week after surgery, I now have my entire vision back after 12 years of wearing spectacles (-5.5) in both of my eyes due to her excellent advice and instructions!",
     },
     {
-      name: "Patient Review",
-      tag: "Envision Eye Clinic  ·  Aundh, Pune",
+      name: "Vinayak Savadi",
+      tag: "LASIK Surgery  ·  Google Review",
       quote:
-        "From expert consultation to friendly support, we’re here for you every step of the way. Your vision deserves the best care.",
+        "Dr Vaishali Sathe is the best Ophthalmologist. She did my LASIK surgery few months ago. Her attention to detail in explaining the process and its benefits along with limitations is crystal clear for taking the right decision. The process of Surgery was very smooth and effective, Dr Vaishali is very crisp and accurate in her process handling the delicate organ in Eye! Thank you very much Vaishali my vision has gone up by notches and helped my confidence a lot!",
     },
     {
-      name: "Happy Patient",
-      tag: "Eye Care Pune  ·  Envision Eye Clinic",
+      name: "Tushar Dogra",
+      tag: "RELEX SMILE Surgery  ·  Google Review",
       quote:
-        "At Envision Eye Clinic, every eye check-up is focused on detailed diagnosis, compassionate care, and the right guidance for your vision.",
+        "My wife got her RELEX SMILE surgery done here. Dr. Vaishali is really professional and keeps her patients very confident before, during and even after the surgery. All done nicely. My father also got his cataract surgeries here.",
     },
+    {
+      name: "Shivangi J.",
+      tag: "LASIK Surgery  ·  Google Review",
+      quote:
+        "I did my lasik surgery with Dr. Vaishali on Apr'23. She is very passionate about her work so she goes by book. Good consultation, building trust in patient, pros/cons of the procedure were explained very well. Overall experience was extremely good. I recommend Dr. Vaishali for your treatment. Good luck!!",
+    },
+    // {
+    //   name: "Patient Review",
+    //   tag: "Envision Eye Clinic  ·  Aundh, Pune",
+    //   quote:
+    //     "From expert consultation to friendly support, we’re here for you every step of the way. Your vision deserves the best care.",
+    // },
+    // {
+    //   name: "Happy Patient",
+    //   tag: "Eye Care Pune  ·  Envision Eye Clinic",
+    //   quote:
+    //     "At Envision Eye Clinic, every eye check-up is focused on detailed diagnosis, compassionate care, and the right guidance for your vision.",
+    // },
   ],
 };

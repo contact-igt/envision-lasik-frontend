@@ -16,20 +16,6 @@ export default function TreatmentSection({ onOpenModal }: TreatmentSectionProps)
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(false);
 
-  const handlePlayClick = () => {
-    if (videoRef.current) {
-      videoRef.current.play();
-      setIsPlaying(true);
-    }
-  };
-
-  const handlePauseClick = () => {
-    if (videoRef.current) {
-      videoRef.current.pause();
-      setIsPlaying(false);
-    }
-  };
-
   return (
     <section>
       {/* ── What Happens During Your LASIK Evaluation ── */}
@@ -123,7 +109,7 @@ export default function TreatmentSection({ onOpenModal }: TreatmentSectionProps)
           {/* Recovery Tags + CTA */}
           <div className="flex flex-col items-center md:flex-row mt-12 bg-gradient-to-br from-[#3b7dba] to-[#2c6396] rounded-3xl p-8 shadow-xl">
             <div>
-            <p className="text-white font-bold text-lg mb-3 text-start">What You Get at Envision</p>
+            <p className="text-white font-bold text-lg mb-3 text-center md:text-start">What You Get at Envision</p>
             
 
             {/* Tags and Button */}
@@ -140,7 +126,7 @@ export default function TreatmentSection({ onOpenModal }: TreatmentSectionProps)
             </div>
                             <button
                 onClick={onOpenModal}
-                className="flex-shrink-0 w-fit h-fit inline-flex items-center gap-2 bg-[#a6c516] hover:bg-[#8fa813] text-white font-black px-8 py-4 rounded-full transition-all duration-200 shadow-lg hover:scale-105 active:scale-95 text-sm whitespace-nowrap"
+                className="flex-shrink-0 w-fit h-fit inline-flex items-center gap-2 bg-[#a6c516] hover:bg-[#8fa813] text-white font-black px-8 py-4 rounded-full transition-all duration-200 shadow-lg hover:scale-105 active:scale-95 text-sm whitespace-nowrap mt-6"
               >
                 Check LASIK Eligibility <ArrowRight size={16} />
               </button>
